@@ -530,6 +530,11 @@ Through this project, I practised:
 - Using Boolean conditions to evaluate collisions and validate food positions.
 - Passing arguments between functions to support snake growth.
 - Updating the scoreboard dynamically.
+
+Further clarification on snake game
+-screen.tracer(0) disable screen automation when navigating changes
+-screen.updates() will manually decide the timing of when you display the latest updates
+-screen.ontimer(function_reference,ontimer=250)
 - Using `ontimer()` to schedule repeated game movement.
 - Connecting keyboard inputs to directional controls.
 
