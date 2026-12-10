@@ -6,6 +6,7 @@ import random
 screen = Screen()
 screen.setup(width=800,height=600) # 800/2-(20+20/2) xcor range it to 400-20=380 
 screen.bgcolor("black")
+screen.tracer(0)
 print(img)
 screen.title("My Snake Game")
 score=0
@@ -106,7 +107,7 @@ def move_snake():
         new_x = segment_parts[index - 1].xcor()
         new_y = segment_parts[index - 1].ycor()
         segment_parts[index].goto(new_x, new_y)
-
+    screen.update()
     segment_parts[0].forward(20)
 
     collision_flagged = eval_collision()
